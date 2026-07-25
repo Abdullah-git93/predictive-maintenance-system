@@ -1,0 +1,38 @@
+id,machine_id,machine_name,equipment_type,action,performed_by,created_at,related_alert_id
+035a897458a6,2d13f19f1be6,Crusher-01,crusher,Routine bearing lubrication completed.,Reliability Team,2026-06-08 14:09:13.460858,
+4b2335d20ad8,7960fb527306,Raw Mill-01,raw_mill,Routine bearing lubrication completed.,Reliability Team,2026-06-08 14:09:13.465430,
+140d62dae1d0,67952cb4410c,Coal Mill-01,coal_mill,Routine bearing lubrication completed.,Reliability Team,2026-06-08 14:09:13.467368,
+f06a64493740,4a522265e200,Rotary Kiln-01,rotary_kiln,Routine bearing lubrication completed.,Reliability Team,2026-06-08 14:09:13.468956,
+e4855e882be4,a7b71d0852ca,Cement Mill-01,cement_mill,Routine bearing lubrication completed.,Reliability Team,2026-06-08 14:09:13.471147,
+6d2a440126e4,e5417811593e,Packing Machine-01,packing_machine,Routine bearing lubrication completed.,Reliability Team,2026-06-08 14:09:13.472707,
+f2752c5be884,2d13f19f1be6,Crusher-01,crusher,Quarterly vibration analysis — all readings nominal.,Reliability Team,2026-06-20 14:09:13.461092,
+3cd27fd37fd6,7960fb527306,Raw Mill-01,raw_mill,Quarterly vibration analysis — all readings nominal.,Reliability Team,2026-06-20 14:09:13.465568,
+2640fd15b023,67952cb4410c,Coal Mill-01,coal_mill,Quarterly vibration analysis — all readings nominal.,Reliability Team,2026-06-20 14:09:13.467481,
+0bf8e3ddcfd7,4a522265e200,Rotary Kiln-01,rotary_kiln,Quarterly vibration analysis — all readings nominal.,Reliability Team,2026-06-20 14:09:13.469037,
+863390fea0e9,a7b71d0852ca,Cement Mill-01,cement_mill,Quarterly vibration analysis — all readings nominal.,Reliability Team,2026-06-20 14:09:13.471235,
+43711f350b92,e5417811593e,Packing Machine-01,packing_machine,Quarterly vibration analysis — all readings nominal.,Reliability Team,2026-06-20 14:09:13.472839,
+81c3b715ee08,2d13f19f1be6,Crusher-01,crusher,Replaced worn drive belt during scheduled stop.,Reliability Team,2026-07-01 14:09:13.461168,
+799ba7df75f6,7960fb527306,Raw Mill-01,raw_mill,Replaced worn drive belt during scheduled stop.,Reliability Team,2026-07-01 14:09:13.465652,
+55ede78cdf83,67952cb4410c,Coal Mill-01,coal_mill,Replaced worn drive belt during scheduled stop.,Reliability Team,2026-07-01 14:09:13.467533,
+e75983dfc2e1,4a522265e200,Rotary Kiln-01,rotary_kiln,Replaced worn drive belt during scheduled stop.,Reliability Team,2026-07-01 14:09:13.469088,
+4ed5d2a28f86,a7b71d0852ca,Cement Mill-01,cement_mill,Replaced worn drive belt during scheduled stop.,Reliability Team,2026-07-01 14:09:13.471285,
+f79ee8bf97dd,e5417811593e,Packing Machine-01,packing_machine,Replaced worn drive belt during scheduled stop.,Reliability Team,2026-07-01 14:09:13.472948,
+3a319e8bf337,67952cb4410c,Coal Mill-01,coal_mill,"Auto-resolved: health recovered above threshold (was warning, Fire Risk).",System,2026-07-08 18:23:08.733069,9ad125ee766b
+e61ee031d30c,67952cb4410c,Coal Mill-01,coal_mill,"Auto-resolved: health recovered above threshold (was warning, Fire Risk).",System,2026-07-08 18:23:28.962955,8031d8fbf9b8
+913570e0e0a0,67952cb4410c,Coal Mill-01,coal_mill,"Auto-resolved: health recovered above threshold (was warning, Fire Risk).",System,2026-07-08 18:23:36.703628,994fa85c72be
+41bf1310489e,67952cb4410c,Coal Mill-01,coal_mill,"Auto-resolved: health recovered above threshold (was warning, Fire Risk).",System,2026-07-08 18:24:47.260475,d7134078e859
+220acba34997,67952cb4410c,Coal Mill-01,coal_mill,"Auto-resolved: health recovered above threshold (was warning, Fire Risk).",System,2026-07-08 18:25:58.275784,8f16ae7d713c
+0329d76363c6,4a522265e200,Rotary Kiln-01,rotary_kiln,"Auto-resolved: health recovered above threshold (was warning, Burner Failure).",System,2026-07-08 18:35:44.728613,a6b2a938ed10
+1d6ac1288920,a7b71d0852ca,Cement Mill-01,cement_mill,"Auto-resolved: health recovered above threshold (was warning, Motor Problems).",System,2026-07-09 10:32:17.084975,6001be33f188
+093aae65f6ae,a7b71d0852ca,Cement Mill-01,cement_mill,"Auto-resolved: health recovered above threshold (was warning, Separator Failure).",System,2026-07-09 10:58:27.554096,34ca19fb21ae
+8c11e1344775,a7b71d0852ca,Cement Mill-01,cement_mill,"Auto-resolved: health recovered above threshold (was warning, Separator Failure).",System,2026-07-09 11:07:33.216138,f60c09b89e25
+01d96f51dd67,4a522265e200,Rotary Kiln-01,rotary_kiln,"Auto-resolved: health recovered above threshold (was warning, Burner Failure).",System,2026-07-09 11:19:12.123373,7a79268efc6c
+e22108d49f74,67952cb4410c,Coal Mill-01,coal_mill,"Auto-resolved: health recovered above threshold (was warning, Fire Risk).",System,2026-07-09 11:44:51.298242,b1258d992c6e
+746963a20b0a,a7b71d0852ca,Cement Mill-01,cement_mill,"Auto-resolved: health recovered above threshold (was warning, Motor Problems).",System,2026-07-09 11:44:51.298265,d51f08f89b13
+82a49b37018c,e5417811593e,Packing Machine-01,packing_machine,"Auto-resolved: health recovered above threshold (was warning, Conveyor Failure).",System,2026-07-09 11:44:54.681859,63787e38f5bb
+ffa505fffb25,2d13f19f1be6,Crusher-01,crusher,"Auto-resolved: health recovered above threshold (was warning, Excessive Vibration).",System,2026-07-09 11:44:57.989748,10d8d99f1d94
+0c89eefa1abc,7960fb527306,Raw Mill-01,raw_mill,"Auto-resolved: health recovered above threshold (was warning, Blockage).",System,2026-07-09 11:44:57.989794,b1fadb72a591
+1bda1c9d981d,4a522265e200,Rotary Kiln-01,rotary_kiln,"Auto-resolved: health recovered above threshold (was warning, Burner Failure).",System,2026-07-09 11:45:15.030823,8e7fc8ee57ed
+5ef1ca8d1715,a7b71d0852ca,Cement Mill-01,cement_mill,"Auto-resolved: health recovered above threshold (was warning, Motor Problems).",System,2026-07-09 18:23:04.314501,f3c85b115ea7
+9cf5d047e9bc,e5417811593e,Packing Machine-01,packing_machine,"Auto-resolved: health recovered above threshold (was warning, Conveyor Failure).",System,2026-07-11 20:07:31.343001,49649b8d0d8b
+019fb54732a5,7960fb527306,Raw Mill-01,raw_mill,"Auto-resolved: health recovered above threshold (was warning, Grinding Roller Wear).",System,2026-07-11 20:14:06.353989,fa571aff8534

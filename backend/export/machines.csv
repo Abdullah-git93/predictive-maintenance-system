@@ -1,0 +1,7 @@
+id,name,equipment_type,status,created_at
+2d13f19f1be6,Crusher-01,crusher,running,2026-07-08 14:09:13.457669
+7960fb527306,Raw Mill-01,raw_mill,running,2026-07-08 14:09:13.462123
+67952cb4410c,Coal Mill-01,coal_mill,running,2026-07-08 14:09:13.466352
+4a522265e200,Rotary Kiln-01,rotary_kiln,running,2026-07-08 14:09:13.468116
+a7b71d0852ca,Cement Mill-01,cement_mill,running,2026-07-08 14:09:13.469908
+e5417811593e,Packing Machine-01,packing_machine,running,2026-07-08 14:09:13.471885
